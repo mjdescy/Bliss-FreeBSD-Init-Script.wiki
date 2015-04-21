@@ -35,3 +35,7 @@ The Linux version of Bliss is simply a Java archive, and can be installed and ru
     ```sh
     $ rm ./bliss-install-20150316.jar
     ```
+
+## Next Step
+
+[[How to run Bliss from the shell]]
