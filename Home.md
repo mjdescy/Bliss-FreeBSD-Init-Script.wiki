@@ -1,4 +1,4 @@
-This wiki will contain the following pages:
+This wiki contains step-by-step instructions to get Bliss running as a daemon in a FreeNAS or FreeBSD jail:
 
 1. [[How to create a jail for Bliss and add storage]]
 2. [[How to install Java in the jail]]
