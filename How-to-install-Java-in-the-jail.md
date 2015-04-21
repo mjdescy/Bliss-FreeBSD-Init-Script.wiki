@@ -9,3 +9,7 @@ Bliss is a Java application, and requires a Java runtime environment to run. The
     ```sh
     $ pkg install openjdk
     ```
+
+## Next Step
+
+[[How to download and install Bliss in a FreeBSD jail]]
