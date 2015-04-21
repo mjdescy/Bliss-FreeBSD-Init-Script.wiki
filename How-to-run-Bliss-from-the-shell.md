@@ -41,3 +41,7 @@ Bliss can be run in the shell under any user account, though that user account m
     ```sh
     $ kill 99999
     ```
+
+## Next Step
+
+[[How to run Bliss as a FreeBSD daemon]]
