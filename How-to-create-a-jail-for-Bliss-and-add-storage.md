@@ -19,3 +19,7 @@ These instructions apply to FreeNAS, but you can adapt them to work on vanilla F
     ```sh
     $ mkdir /mnt/music
     ```
+
+## Next step
+
+[[How to install Java in the jail]]
