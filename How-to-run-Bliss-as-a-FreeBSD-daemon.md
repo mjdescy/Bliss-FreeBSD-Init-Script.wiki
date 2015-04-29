@@ -2,9 +2,10 @@ To run Bliss as a [daemon][daemonDef], and ensure that it will start after a reb
 
 [daemonDef]: https://www.freebsd.org/doc/en/books/handbook/basics-processes.html
 
-[Installing Java][javaInstall] is the only prerequisite to this process.
+[Installing Java][javaInstall] and [running Bliss from the shell][shellRun] at least once are the only prerequisites to this process.
 
-[javaInstall]: How-to-install-Java-in-the-jail
+[javaInstall]: ./How-to-install-Java-in-the-jail
+[shellRun]: ./How-to-run-Bliss-from-the-shell
 
 **Note:** You will need to edit at least one file to set this up. If you are not comfortable with `vi`, which comes [pre-installed on FreeBSD systems][editors], try `ee`, the [easy editor][ee]. Alternatively, you may install `nano` which is easier to use and has on-screen help at all times.
 
