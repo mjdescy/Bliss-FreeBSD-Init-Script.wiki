@@ -15,13 +15,13 @@ The Linux version of Bliss is simply a Java archive, and can be installed and ru
 3. Download the Bliss install jar file. To do so, use the `fetch` command, and paste in the URL of the Bliss jar file. Remove any characters after “.jar” in the URL copied from the Bliss website. (As Bliss versions increase, the URL will change. Check the Bliss website's Linux download page for the current jar file URL. You must omit the characters after ".jar" in the URL.)
 
     ```sh
-    $ fetch http://www.blisshq.com/downloads/bliss-install-20150423.jar
+    $ fetch http://www.blisshq.com/downloads/bliss-install-20150522.jar
     ```
 
 4. Run the Bliss installer with the `-console` flag.
 
     ```sh
-    $ java -jar bliss-install-20150423.jar -console
+    $ java -jar bliss-install-20150522.jar -console
     ```
 
 5. The installer will prompt for acceptance of the user agreement. Enter `1`.
@@ -33,7 +33,7 @@ The Linux version of Bliss is simply a Java archive, and can be installed and ru
 8. Bliss is now installed. You can now delete the installer file.
 
     ```sh
-    $ rm ./bliss-install-20150423.jar
+    $ rm ./bliss-install-20150522.jar
     ```
 
 ## Next Step
